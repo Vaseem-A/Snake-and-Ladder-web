@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snake & Ladder – Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <h1>Snake & Ladder</h1>
+
+    <div class="board-wrapper">
+      <div class="board" id="board"></div>
+      <!-- layer for snakes & ladders lines -->
+      <div class="connections-layer" id="connections-layer"></div>
+    </div>
+
+    <div class="panel">
+      <div class="turn-info">
+        Player: <span id="current-player-label">1</span>
+      </div>
+
+      <button id="roll-btn" disabled>Roll Dice</button>
+
+      <div class="dice-wrapper">
+        <div class="dice" id="dice">
+          <span class="dot dot-1"></span>
+          <span class="dot dot-2"></span>
+          <span class="dot dot-3"></span>
+          <span class="dot dot-4"></span>
+          <span class="dot dot-5"></span>
+          <span class="dot dot-6"></span>
+        </div>
+        <span class="dice-text">Dice: <span id="dice-result">-</span></span>
+      </div>
+
+      <span class="pos-label">Pos:</span>
+      <span id="player-pos">1</span>
+    </div>
+
+    <p class="note">
+      Snakes: head on higher number, tail on lower (you slide down).  
+      Ladders: bottom number climbs to the top.
+    </p>
+  </div>
+
+  <!-- Player selection UI (modal) -->
+  <div class="overlay" id="player-overlay">
+    <div class="player-modal">
+      <h2>How many players?</h2>
+      <p>Select between 1 and 4 players.</p>
+      <div class="player-buttons">
+        <button class="player-count-btn" data-count="1">1</button>
+        <button class="player-count-btn" data-count="2">2</button>
+        <button class="player-count-btn" data-count="3">3</button>
+        <button class="player-count-btn" data-count="4">4</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
